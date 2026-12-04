@@ -24,7 +24,7 @@ function reunionPayload(intake: ReunionIntake = INTAKE) {
 
 describe('상품 값 한 곳', () => {
   it('값 표기가 금액과 같다', () => {
-    expect(REUNION_PRICES.ko).toEqual({ amount: 4900, currency: 'KRW' });
+    expect(REUNION_PRICES.ko).toEqual({ amount: 5900, currency: 'KRW' });
     for (const l of LOCALES) {
       const { amount, currency } = REUNION_PRICES[l];
       const shown = REUNION_PRICE_TEXT[l].replace(/[^0-9.]/g, '');
@@ -32,7 +32,7 @@ describe('상품 값 한 곳', () => {
     }
   });
 
-  it('방 하나의 보통 값과 같다(4,900원에 할인 없이. 올리자던 11-07 안과 6,900원 안은 바뀌었다)', () => {
+  it('방 하나의 보통 값과 같다(5,900원에 할인 없이. 12-04에 4,900원에서 5,900원으로 올렸다)', () => {
     for (const l of LOCALES) expect(REUNION_PRICES[l]).toEqual(PRICES[l]);
   });
 

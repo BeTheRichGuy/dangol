@@ -187,7 +187,7 @@ describe('재회 값', () => {
 
   it('별도 상품이지만 값은 방 하나의 보통 값과 같고 할인(첫 구매 값)이 없다', () => {
     for (const l of ['ko', 'ja', 'en'] as const) expect(REUNION_PRICES[l].amount).toBe(PRICES[l].amount);
-    expect(REUNION_PRICES.ko.amount).toBe(4900);
+    expect(REUNION_PRICES.ko.amount).toBe(5900);
   });
 });
 

@@ -6,7 +6,7 @@ export const XMAS_ROOM = 'xmas' as const;
 export const XMAS_OFFER_MS = 4 * 60 * 60 * 1000;
 
 export const XMAS_DEAL: Record<Locale, { amount: number; text: string }> = {
-  ko: { amount: 4900, text: '4,900원' },
+  ko: { amount: 5900, text: '5,900원' },
   en: { amount: 999, text: '$9.99' },
   ja: { amount: 1500, text: '1,500円' },
 };

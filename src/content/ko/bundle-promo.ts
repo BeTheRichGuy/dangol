@@ -4,7 +4,7 @@ export const BUNDLE_PROMO_KO: BundlePromoCopy = {
   name: '5개 방 묶음',
   badge: '오픈 기념',
   prices: {
-    list: '24,500원',
+    list: '29,500원',
     bundle: '9,900원',
   },
   listSr: '다섯 방을 따로 사면',

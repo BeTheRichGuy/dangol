@@ -284,10 +284,10 @@ describe('할인율 표시(할인되는 것은 모두 할인율을 적는다)', 
     expect(percentOff(100, 0)).toBe(0);
   });
 
-  it('실제 값에서 나온 비율: 첫 구매 49·48·49, 5개 방 묶음 59·59·60, 3개 고르기 52·52·52', () => {
-    expect(['ko', 'en', 'ja'].map((l) => firstPercentOff(l as Locale))).toEqual([49, 68, 68]);
-    expect(['ko', 'en', 'ja'].map((l) => bundlePercentOff(l as Locale))).toEqual([59, 74, 75]);
-    expect(['ko', 'en', 'ja'].map((l) => pickPercentOff(l as Locale))).toEqual([52, 70, 70]);
+  it('실제 값에서 나온 비율: 첫 구매 57·68·68, 5개 방 묶음 66·74·75, 3개 고르기 60·70·70', () => {
+    expect(['ko', 'en', 'ja'].map((l) => firstPercentOff(l as Locale))).toEqual([57, 68, 68]);
+    expect(['ko', 'en', 'ja'].map((l) => bundlePercentOff(l as Locale))).toEqual([66, 74, 75]);
+    expect(['ko', 'en', 'ja'].map((l) => pickPercentOff(l as Locale))).toEqual([60, 70, 70]);
 
     for (const l of LOCALES) expect(bundlePercentOff(l)).toBe(percentOff(BUNDLE_PRICES[l].list, BUNDLE_PRICES[l].amount));
     for (const l of LOCALES) expect(pickPercentOff(l)).toBe(percentOff(PRICES[l].amount * 3, PICK_PRICES[l].amount));

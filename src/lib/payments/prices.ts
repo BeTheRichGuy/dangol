@@ -3,7 +3,7 @@ import type { Locale } from '@/content/locale';
 export type Currency = 'KRW' | 'JPY' | 'USD';
 
 export const PRICES: Record<Locale, { amount: number; currency: Currency }> = {
-  ko: { amount: 4900, currency: 'KRW' },
+  ko: { amount: 5900, currency: 'KRW' },
   ja: { amount: 890, currency: 'JPY' },
   en: { amount: 629, currency: 'USD' },
 };

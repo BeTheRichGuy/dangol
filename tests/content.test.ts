@@ -330,9 +330,9 @@ describe('legal and static pages', () => {
 
   it('pricing lists all five rooms with their own price in every language, plus the other currencies', () => {
     const cases = [
-      ['en', LEGAL, '$6.29', ['The many sides of you', '4,900원', '890円', 'Toss Payments']],
-      ['ko', LEGAL_KO, '4,900원', ['$6.29', '890円', '토스페이먼츠', '부가세 포함']],
-      ['ja', LEGAL_JA, '890円', ['$6.29', '4,900원']],
+      ['en', LEGAL, '$6.29', ['The many sides of you', '5,900원', '890円', 'Toss Payments']],
+      ['ko', LEGAL_KO, '5,900원', ['$6.29', '890円', '토스페이먼츠', '부가세 포함']],
+      ['ja', LEGAL_JA, '890円', ['$6.29', '5,900원']],
     ] as const;
     for (const [locale, docs, price, extra] of cases) {
       const sections = docs.pricing.sections;

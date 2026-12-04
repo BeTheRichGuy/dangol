@@ -25,7 +25,7 @@ export interface BundlePrice {
 }
 
 export const BUNDLE_PRICES: Record<Locale, BundlePrice> = {
-  ko: { amount: 9900, currency: 'KRW', list: 24500 },
+  ko: { amount: 9900, currency: 'KRW', list: 29500 },
   ja: { amount: 1100, currency: 'JPY', list: 4450 },
   en: { amount: 790, currency: 'USD', list: 3145 },
 };

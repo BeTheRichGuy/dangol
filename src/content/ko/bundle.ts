@@ -2,7 +2,7 @@ import type { BundleCopy } from '../en/bundle';
 
 export const BUNDLE_KO: BundleCopy = {
   price: '9,900원',
-  listPrice: '24,500원',
+  listPrice: '29,500원',
   lanterns: '등불 15개',
   checkout: {
     title: '결제',
@@ -75,7 +75,7 @@ export const BUNDLE_KO: BundleCopy = {
     name: '3개 고르기',
     tabAll: '다섯 방 전부',
     price: '7,000원',
-    list: '14,700원',
+    list: '17,700원',
     badge: '골라 담기',
     cta: '3개 고르기',
     checkout: {

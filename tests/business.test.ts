@@ -35,7 +35,7 @@ describe('business info', () => {
 
   it('the pricing page server HTML lists every room with its description and the won, yen and dollar prices', () => {
     const html = renderToStaticMarkup(createElement(LegalDocument, { legalKey: 'pricing', path: '/pricing' }));
-    for (const text of ['4,900원', '890円', '$6.29', 'The many sides of you', 'href="/pricing"', 'href="/refund"']) {
+    for (const text of ['5,900원', '890円', '$6.29', 'The many sides of you', 'href="/pricing"', 'href="/refund"']) {
       expect(html, text).toContain(text);
     }
   });

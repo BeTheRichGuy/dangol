@@ -83,7 +83,7 @@ try {
     await page.waitForTimeout(600);
 
     const cta = pitch.getByRole('link', { name: /율의 종합 풀이 이어 읽기/ });
-    check(width, '주 버튼 율의 종합 풀이 이어 읽기(값 두 줄)', (await cta.count()) === 1 && /4,900원/.test(await cta.innerText()) && /2,490원/.test(await cta.innerText()));
+    check(width, '주 버튼 율의 종합 풀이 이어 읽기(값 두 줄)', (await cta.count()) === 1 && /5,900원/.test(await cta.innerText()) && /2,490원/.test(await cta.innerText()));
     check(width, '열두 절 목차', (await pitch.locator('ol.rs-menu__list > li').count()) === 12);
     check(width, '무료에서 본 것 표시(왜 그런지까지 5, 이어서 2, 새로 5)', (await pitch.locator('[data-kind="why"]').count()) === 5 && (await pitch.locator('[data-kind="more"]').count()) === 2 && (await pitch.locator('[data-kind="new"]').count()) === 5);
     check(width, '보조 네 방', (await pitch.locator('ul.rs-menu__list a.rs-menu__room').count()) === 4);
@@ -97,7 +97,7 @@ try {
     await box.waitFor({ timeout: 20_000 }).catch(() => {});
     check(width, '확인 상자 율의 종합 풀이 · 2장부터', (await box.getByRole('heading', { name: '율의 종합 풀이 · 2장부터' }).count()) === 1);
     const text = (await box.innerText()).replace(/\s+/g, ' ');
-    check(width, '4,900원 한 번·작성 2~5분·보관 조건·환불 조건', /4,900원, 한 번만/.test(text) && /2~5분/.test(text) && /보관함에 남고/.test(text) && /청약철회/.test(text));
+    check(width, '5,900원 한 번·작성 2~5분·보관 조건·환불 조건', /5,900원, 한 번만/.test(text) && /2~5분/.test(text) && /보관함에 남고/.test(text) && /청약철회/.test(text));
     check(width, '방 웹툰과 긴 소개는 방 둘러보기로 묶이고 처음부터 펼쳐져 있다', (await page.locator('details.rm-browse[open]').count()) === 1);
     check(width, '열리는 목차도 처음부터 펼쳐져 있다', (await page.locator('details.rm-continue__opens[open]').count()) === 1);
     check(width, '목차는 열리는 목차 하나뿐이다(이 방에서 읽는 것이 따로 뜨지 않는다)', (await page.locator('ol.rm-contents').count()) === 1 && (await page.locator('#room-contents').count()) === 0 && (await page.getByText('이 방에서 읽는 것').count()) === 0);

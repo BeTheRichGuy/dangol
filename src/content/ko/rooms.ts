@@ -4,7 +4,7 @@ import { REUNION_GUIDE_NAME } from '@/lib/reunion/product';
 import { REUNION_ROOM_KO } from './reunion-room';
 import { hasBatchim } from './josa';
 
-const PRICE = '4,900원';
+const PRICE = '5,900원';
 
 export const ROOMS_KO: DeepPartial<RoomsCopy> = {
 
